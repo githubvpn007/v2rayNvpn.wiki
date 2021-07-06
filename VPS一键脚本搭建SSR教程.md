@@ -262,7 +262,7 @@ BBR 是 Google 的一款 SSR 加速产品，使用下面的命令就可以实现
 
 # 5、客户端搭建ssr代理
 
-客户端版本下载地址：[https://github.com/shadowsocksrr/shadowsocksr-csharp/releases](ShadowsocksR-win-x.x.x.zip)  
+客户端版本下载地址：[ShadowsocksR-win-x.x.x.zip](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases)  
 
 以Windows为例：  
 
