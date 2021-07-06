@@ -62,9 +62,9 @@ shadowsocks 正常工作需要服务器端和客户端两端合作实现，首�
 
 # 2、SSH 连接 Hostwinds
 
-首先你需要通过 SSH 连接 Hostwinds 的 Linux VPS，连接 Linux VPS 需要使用 SSH 工具，这里推荐使用 Xshell 可以复制粘贴命令，Xshell 本身是需要付款的，作为中国人当然是使用 XX 版了，这里提供下载包如下所示：
+首先你需要通过 SSH 连接 Hostwinds 的 Linux VPS，连接 Linux VPS 需要使用 SSH 工具，这里推荐使用 Xshell 可以复制粘贴命令，Xshell 本身是需要付款的，作为中国人当然是使用 XX 版了，这里提供下载包如下所示：  
 
-Xshell 下载地址：[Xshell](https://github-releases.githubusercontent.com/382262117/411ca880-de71-11eb-8d2a-0b161764fbdd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T074626Z&X-Amz-Expires=300&X-Amz-Signature=f1c869971e14bd3dd145b6e7692eea50e85a99c171e4ea627d8d23e1e951bdc3&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=382262117&response-content-disposition=attachment%3B%20filename%3DXshell-7.0.0073p.1.zip&response-content-type=application%2Foctet-stream)
+Xshell 下载地址：[Xshell](https://github.com/githubvpn007/v2rayNvpn/releases/tag/Xshell-7.0)  
 
 下载后解压安装即可。  
 
@@ -262,7 +262,7 @@ BBR 是 Google 的一款 SSR 加速产品，使用下面的命令就可以实现
 
 # 5、客户端搭建ssr代理
 
-客户端版本下载地址：[https://github-releases.githubusercontent.com/98540438/1bb14900-6477-11e9-9f77-ed7bfa0078e1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T083814Z&X-Amz-Expires=300&X-Amz-Signature=b53cb8f71e6a7b9bc4a1febd246d5b3084b4d58fe1908bd2db6e9e6f6ec67d34&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=98540438&response-content-disposition=attachment%3B%20filename%3DShadowsocksR-win-4.9.2.zip&response-content-type=application%2Foctet-stream](ShadowsocksR-win-4.9.2.zip)  
+客户端版本下载地址：[https://github.com/shadowsocksrr/shadowsocksr-csharp/releases](ShadowsocksR-win-x.x.x.zip)  
 
 以Windows为例：  
 
