@@ -162,7 +162,7 @@ OK，出现这个界面就表示 V2Ray 已经安装完成了。
 
 # 5、V2Ray客户端配置  
 
-**下载地址**：[下载v2rayN-Core.zip](https://github-releases.githubusercontent.com/199570071/fefb2900-dc1c-11eb-88dc-2a96cf79b432?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T070327Z&X-Amz-Expires=300&X-Amz-Signature=20dd1404af60e3b5f221634ea3ff9a6bda85b8033dee4f93acc85d6e95bc2945&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=199570071&response-content-disposition=attachment%3B%20filename%3Dv2rayN-Core.zip&response-content-type=application%2Foctet-stream)  
+**下载地址**：[下载v2rayN-Core.zip](https://github.com/2dust/v2rayN/releases)  
 
 对v2rayN-Core.zip进行解压,双击 v2rayN.exe 打开软件  
 ![1](https://camo.githubusercontent.com/7e6ad47fef214162ebd1015de49c911b500d7f18b387735f31c2ab5b8cb56420/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343435353838312d3739393439363530332e6a7067)  
