@@ -157,16 +157,17 @@ OK，出现这个界面就表示 V2Ray 已经安装完成了。
 
 回车，然后选择安装 BBR 或者 锐速 来优化 V2Ray
 
-只是还想再啰嗦一下，如果你是使用国际大厂的 VPS，并且是按照此教程流程来安装 V2Ray 的话，请自行在安全组 (防火墙) 开放端口和 UDP 协议 (如果你要使用含有 mKCP 的传输协议)
-5、V2Ray客户端配置
+只是还想再啰嗦一下，如果你是使用国际大厂的 VPS，并且是按照此教程流程来安装 V2Ray 的话，请自行在安全组 (防火墙) 开放端口和 UDP 协议 (如果你要使用含有 mKCP 的传输协议)  
 
-下载地址：客户端
 
-对v2ray-windows-64.zip进行解压，然后将下载的V2RayN.exe复制到解压后的目录，即两个下载好的文件需要在同一目录。
+# 5、V2Ray客户端配置
 
-V2Ray客户端配置
+**下载地址**：[https://github-releases.githubusercontent.com/199570071/2c5cbc00-bc07-11eb-9f62-8c6824828e52?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T064216Z&X-Amz-Expires=300&X-Amz-Signature=47085ca3031361e133d0f378563f51248e449623f00b13d5a2bb80c6a5ae561b&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=199570071&response-content-disposition=attachment%3B%20filename%3Dv2rayN-Core.zip&response-content-type=application%2Foctet-stream](下载v2rayN-Core.zip)
 
-配置
+对v2rayN-Core.zip进行解压,双击 v2rayN.exe 打开软件  
+![1](https://camo.githubusercontent.com/7e6ad47fef214162ebd1015de49c911b500d7f18b387735f31c2ab5b8cb56420/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343435353838312d3739393439363530332e6a7067)
+
+**配置**
 
 运行 V2RayN.exe，然后进行配置。
 
@@ -174,6 +175,10 @@ V2Ray客户端配置
 
 如果你的服务端配置是协议 vmess，则配置如下：
 
-V2ray客户端配置
+![V2ray客户端配置](https://camo.githubusercontent.com/8911904bf0fec43b19ecb31b1ffbc3a90441095c9cffe10f3341b6cc4cbe83e6/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343530343330382d3230323537373735322e6a7067)  
+![4](https://camo.githubusercontent.com/fe600370692df8ad1acadaaa4745f356e60c77f11a022a54aa93bba4ec936169/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343530373033382d313630393738313530382e6a7067)  
 
-6、Hostwinds 搭建 V2Ray 总结
+**打开PAC模式(意思是自动选择是否走vpn代理，一般国内域名则不走代理)**
+![6](https://camo.githubusercontent.com/e289e32bac11706a60cbe88a0713d8d758587b0909689d7ba876ca34192c9f54/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343531303037372d313433323736313135352e6a7067)
+
+
