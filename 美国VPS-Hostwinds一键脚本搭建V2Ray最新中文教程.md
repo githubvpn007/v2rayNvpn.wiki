@@ -30,31 +30,31 @@ V2Ray是在Shadowsocks的作者被请喝茶之后出现的一个开源项目，�
 
 首先确认不要使用任何代理，网络是什么 IP 就是什么 IP ，不然可能需要人工审核，导致 Hostwinds VPS 购买显示 "Pending" 状态， 不能即时创建服务激活。
 
-1、通过 [Hostwinds 优惠链接进入](https://www.hostwinds.com/)Hostwinds 首页，选择 “VPS” 下的 "Unmanaged VPS" ，这里是最便宜的**(注意千万不要选择页面上 3.29 美元那个，那个是虚拟空间，不是 VPS !!!)**。
+1、通过 [Hostwinds 优惠链接进入](https://www.hostwinds.com/)Hostwinds 首页，选择 “VPS” 下的 "Unmanaged VPS" ，这里是最便宜的**(注意千万不要选择页面上 3.29 美元那个，那个是虚拟空间，不是 VPS !!!)**。  
 
 ![Hostwinds注册首页](https://camo.githubusercontent.com/2ffca6ecd2813e411d14aa1ae03a9b3c436711c1d62a81cf3c7f9be5f545b7d4/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333833393833322d3737333134313437342e6a7067)  
 
-2、进入 VPS 选择页面后，根据自己的需要的配置选择套餐，一般我们选择最低配置就够用了，然后点击 “Order” 按钮进入信息填写页面，如下所示：
+2、进入 VPS 选择页面后，根据自己的需要的配置选择套餐，一般我们选择最低配置就够用了，然后点击 “Order” 按钮进入信息填写页面，如下所示：  
 
 ![首页](https://camo.githubusercontent.com/1816508c514979b7deae5be1892596bbe84cba2b45e62b13c57968b92f72ca16/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333930303836372d313330313531303133352e6a7067)  
 
-3、进入信息填写页面后首先填写账号信息，一般是新用户我们填写左边的姓、名、邮箱、密码，然后点击 “Submit” 进入下一步，如下图所示：
+3、进入信息填写页面后首先填写账号信息，一般是新用户我们填写左边的姓、名、邮箱、密码，然后点击 “Submit” 进入下一步，如下图所示：  
 
 ![Hostwinds注册信息填写](https://camo.githubusercontent.com/1cfe1a4ef668b9fa85538714fde446f635a68a2f91d8c2be9d2015580ba11f90/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333932343836342d313734383233363631302e6a7067)  
 
-4、页面跳转后填写用户信息，如下图所示：
+4、页面跳转后填写用户信息，如下图所示：  
 
 ![Hostwinds用户信息](https://camo.githubusercontent.com/d3fc65e6278512176176ce3afb69b09de4b0c3af48929095e007f4695c60d807/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333932363134352d313037383137393437352e6a7067)  
 
-5、然后选择购买时间、数据中心 、操作系统，红色部分需要自己选择，绿色一般我们默认，可以按月购买，但是建议第一次购买时间选择长一点，这样优惠要大很多，不然后面续费优惠力度就没有这么大了。 如下图所示：
+5、然后选择购买时间、数据中心 、操作系统，红色部分需要自己选择，绿色一般我们默认，可以按月购买，但是建议第一次购买时间选择长一点，这样优惠要大很多，不然后面续费优惠力度就没有这么大了。 如下图所示：  
 
-![Hostwinds套餐选择2](https://camo.githubusercontent.com/60624a9dfe0b6d01af0c804bb262aca9b016fd8d6df66ac45ba26091d17ae0b8/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333932373434302d3639363535323733322e6a7067)  
+![Hostwinds套餐选择2](https://camo.githubusercontent.com/60624a9dfe0b6d01af0c804bb262aca9b016fd8d6df66ac45ba26091d17ae0b8/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333932373434302d3639363535323733322e6a7067)    
 
-6、默认是自动云备份的，如果不需要去掉勾选， 如下图所示：
+6、默认是自动云备份的，如果不需要去掉勾选， 如下图所示：  
 
 ![Hostwinds套餐选择3](https://camo.githubusercontent.com/35427730d7aa60a246cc61e7040a1d7ab3b51f080d5c1cf7b2647f2ef73609c4/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333933303731312d3130303433373531342e6a7067)  
 
-7、然后选择付款方式，一般我们选择支付宝进行付款 （只有国内 IP 访问的时候才有支付宝付款方式），如下图所示：
+7、然后选择付款方式，一般我们选择支付宝进行付款 （只有国内 IP 访问的时候才有支付宝付款方式），如下图所示：  
 
 ![Hostwinds支付宝支付](https://camo.githubusercontent.com/b7630fb0a253b005663d79985bbb6be73c9cbabfdc92bca3271945c92018595f/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333933323431382d3436353335333130322e6a7067)  
 
@@ -62,7 +62,7 @@ V2Ray是在Shadowsocks的作者被请喝茶之后出现的一个开源项目，�
 
 ![Hostwinds](https://camo.githubusercontent.com/05c771691a2eae2ff0e42bd172a08d15bb7c9bf598fddc85a07a632b533c3187/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333933343332362d35353237393638302e6a7067)  
 
-9、下单完成后订单结果如下图所示：   
+9、下单完成后订单结果如下图所示：     
 ![1](https://camo.githubusercontent.com/9904fcb6dcf58d1110983b3f28377afde064be5b13ecbcfb7c9aee7586a18fae/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132333933363430372d3832393139363839312e6a7067)  
 
 
@@ -71,11 +71,11 @@ V2Ray是在Shadowsocks的作者被请喝茶之后出现的一个开源项目，�
 
 
 
-# 3、远程连接Hostwinds VPS
+# 3、远程连接Hostwinds VPS  
 
-首先你需要通过 SSH 连接 [Hostwinds](https://www.hostwinds.com/vps/unmanaged-linux) 的 Linux VPS，连接 Linux VPS 需要使用 SSH 工具，这里推荐使用 Xshell 可以复制粘贴命令，Xshell 本身是需要付款的，作为中国人当然是使用 XX 版了，这里提供下载包如下所示：
+首先你需要通过 SSH 连接 [Hostwinds](https://www.hostwinds.com/vps/unmanaged-linux) 的 Linux VPS，连接 Linux VPS 需要使用 SSH 工具，这里推荐使用 Xshell 可以复制粘贴命令，Xshell 本身是需要付款的，作为中国人当然是使用 XX 版了，这里提供下载包如下所示：  
 
-Xshell 下载地址：[Xshell](https://github-releases.githubusercontent.com/382262117/411ca880-de71-11eb-8d2a-0b161764fbdd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T074626Z&X-Amz-Expires=300&X-Amz-Signature=f1c869971e14bd3dd145b6e7692eea50e85a99c171e4ea627d8d23e1e951bdc3&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=382262117&response-content-disposition=attachment%3B%20filename%3DXshell-7.0.0073p.1.zip&response-content-type=application%2Foctet-stream)
+Xshell 下载地址：[Xshell](https://github-releases.githubusercontent.com/382262117/411ca880-de71-11eb-8d2a-0b161764fbdd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T084418Z&X-Amz-Expires=300&X-Amz-Signature=bd6d39f88376964a3eaf5ca3ae0ea6020e6bd02dfaf2e18e1ad9dfeeffe67cf4&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=382262117&response-content-disposition=attachment%3B%20filename%3DXshell-7.0.0073p.1.zip&response-content-type=application%2Foctet-stream)  
 
 下载后解压安装即可。  
 
@@ -138,7 +138,7 @@ OK，按回车继续
 
 OK，出现这个界面就表示 V2Ray 已经安装完成了。  
 
-![VPS如何一键搭建V2Ray](https://camo.githubusercontent.com/5ddcd9f0685f1f0e2725fccb4ac785ae0d2e1ebd5be54b1560b4199a8ecfe024/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343433323338382d3339313538323531362e6a7067)
+![VPS如何一键搭建V2Ray](https://camo.githubusercontent.com/5ddcd9f0685f1f0e2725fccb4ac785ae0d2e1ebd5be54b1560b4199a8ecfe024/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343433323338382d3339313538323531362e6a7067)  
 
 如上图所示，V2Ray 配置信息，Shadowsocks 配置信息都有了  
 
@@ -149,23 +149,23 @@ OK，出现这个界面就表示 V2Ray 已经安装完成了。
 (备注，可能某些 V2Ray 客户端的选项或描述略有不同，但事实上，上面的 V2Ray 配置信息已经足够详细，由于客户端的不同，请对号入座。)  
 
 
-# 优化 V2Ray
+# 优化 V2Ray  
 
-由于本人的脚本在 Debian9 系统会自动开启 BBR 优化加速了，所以不需要再安装 BBR 优化了，如果你是使用其他商家的 VPS 并且是按照此教程流程来安装 V2Ray 的话，那么你可以输入
+由于本人的脚本在 Debian9 系统会自动开启 BBR 优化加速了，所以不需要再安装 BBR 优化了，如果你是使用其他商家的 VPS 并且是按照此教程流程来安装 V2Ray 的话，那么你可以输入  
 
-> v2ray bbr
+> v2ray bbr  
 
-回车，然后选择安装 BBR 或者 锐速 来优化 V2Ray
+回车，然后选择安装 BBR 或者 锐速 来优化 V2Ray  
 
 只是还想再啰嗦一下，如果你是使用国际大厂的 VPS，并且是按照此教程流程来安装 V2Ray 的话，请自行在安全组 (防火墙) 开放端口和 UDP 协议 (如果你要使用含有 mKCP 的传输协议)  
 
 
 # 5、V2Ray客户端配置  
 
-**下载地址**：[下载v2rayN-Core.zip](https://github-releases.githubusercontent.com/199570071/fefb2900-dc1c-11eb-88dc-2a96cf79b432?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T070327Z&X-Amz-Expires=300&X-Amz-Signature=20dd1404af60e3b5f221634ea3ff9a6bda85b8033dee4f93acc85d6e95bc2945&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=199570071&response-content-disposition=attachment%3B%20filename%3Dv2rayN-Core.zip&response-content-type=application%2Foctet-stream)
+**下载地址**：[下载v2rayN-Core.zip](https://github-releases.githubusercontent.com/199570071/fefb2900-dc1c-11eb-88dc-2a96cf79b432?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210706%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210706T070327Z&X-Amz-Expires=300&X-Amz-Signature=20dd1404af60e3b5f221634ea3ff9a6bda85b8033dee4f93acc85d6e95bc2945&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=199570071&response-content-disposition=attachment%3B%20filename%3Dv2rayN-Core.zip&response-content-type=application%2Foctet-stream)  
 
 对v2rayN-Core.zip进行解压,双击 v2rayN.exe 打开软件  
-![1](https://camo.githubusercontent.com/7e6ad47fef214162ebd1015de49c911b500d7f18b387735f31c2ab5b8cb56420/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343435353838312d3739393439363530332e6a7067)
+![1](https://camo.githubusercontent.com/7e6ad47fef214162ebd1015de49c911b500d7f18b387735f31c2ab5b8cb56420/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231383132343435353838312d3739393439363530332e6a7067)  
 
 **配置**
 
