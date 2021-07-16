@@ -41,7 +41,7 @@ win版：[Qv2ray.v2.7.0-pre2.Windows-x64.exe](https://github-releases.githubuser
 
 3、添加订阅
 
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-3.png)
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-6.png)
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-4.png)
 
 <br/>
