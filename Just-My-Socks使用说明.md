@@ -21,4 +21,8 @@ Just My Socks购买教程
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-3.png)  
 
 4.提交注册信息之后  Just My Socks会发一条激活账户的邮件给我们 ，按照以下图片操作即可
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-4.png)  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-4.png)   
+
+5.注册完成之后，回到首页。 点击 “租用主机服务” 
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-5.png)   
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-6.png)   
