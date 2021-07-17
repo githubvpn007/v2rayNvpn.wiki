@@ -15,24 +15,47 @@ Just My Socks购买教程
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-1.png)  
 
+<br/>
+<br/>
+
+
 **2.进入注册界面**  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-2.png)  
+
+<br/>
+<br/>
+
 
 **3.根据下图提示填写注册信息**  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-3.png)  
 
+
+<br/>
+<br/>
+
 **4.提交注册信息之后  Just My Socks会发一条激活账户的邮件给我们 ，按照以下图片操作即可**  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-4.png)   
+
+
+
+<br/>
+<br/>
+
 
 **5.注册完成之后，回到首页。 点击 “租用主机服务”**  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-5.png)   
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-6.png)   
 
-**Just My Socks目前在售的七款套餐分别是**  
+
+
+<br/>
+<br/>
+
+**6.Just My Socks目前在售的七款套餐分别是**  
 
 > Just My Socks新增香港节点，但是资费较贵，适合追求低延迟的游戏玩家或者土豪  
 > Just My Socks最便宜的2.88刀的套餐已经被抢光了，每月包含100GB流量，最多3个设备同时在线。
@@ -48,6 +71,54 @@ Just My Socks购买教程
 |Just My Socks HongKong 500|香港|500G/月|500Mbps|5台|149.99$/月<br/>819.99$/半年<br/>1499.99$/年|
 
 
-**对于绝大部分网友，5.88刀每月的套餐足够(如果设备多或者多人共享，建议9.88刀每月的套餐，土豪可考虑日本套餐)。选好后点击套餐上的“Order Now”按钮，进入套餐信息界面：**
+<br/>
+<br/>
+
+**7.对于绝大部分网友，5.88刀每月的套餐足够(如果设备多或者多人共享，建议9.88刀每月的套餐，土豪可考虑日本套餐)。选好后点击套餐上的“立即购买”按钮，进入套餐信息界面：**  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-7.png)  
+
+
+<br/>
+<br/>
+
+**8.根据自己的需求选择付款周期，然后点击右边的“继续”按钮，进入购物车界面：**  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-8.png)  
+
+<br/>
+<br/>
+
+**9.接着点击右边的“Checkout”进入填写账单信息界面：**  
+
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-9.png) 
+
+> 填写你的电子邮箱（必须要能收到邮件），城市填“Beijing”、“Shanghai”等，国家选“China”，然后设置账户密码和确认密码，付款方式里选Alipay（支付宝）。最后勾选下方的“ > 我已詳閱並同意 服務條款”，点击”完成订购”进入支付宝付款界面。  
+
+
+<br/>
+<br/>
+
+**10.接下来拿出你的手机，打开支付宝扫码付款即可。**  
+
+<br/>
+<br/>
+
+
+**11.Just My Socks会发送一封确认邮件到你的邮箱，请登录邮箱点击链接进行确认。因为第一个链接在国内被屏蔽，请直接点击邮件中的第二个链接。**  
+
+
+
+完成以上步骤即购买完成  
+
+
+
+<br/>
+<br/>
+
+
+
+使用教程
+----
+
+
 
 
