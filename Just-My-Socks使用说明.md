@@ -123,6 +123,7 @@ Just My Socks购买教程
 
 
 **2.打开 我们购买的代理服务器 信息 如图：**  
+
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-10.png)
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jsm-11.png)  
 
@@ -133,6 +134,7 @@ Just My Socks购买教程
 根据自己的需求任意选择一种方式
 
 (1)手动输入服务器地址 端口号、密码等信息。 由于Just My Socks 提供了两种代理协议  ss  和 v2ray。所以服务器信也给出了两部分信息如下图：（[不推荐](#1)）  
+
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-12.png)
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-13.png)  
 
@@ -161,6 +163,7 @@ Just My Socks购买教程
 
 
 **4.经过第3点 中提到的任意一种方式导入服务器之后， 您都需要“更新订阅”  然后 “选择一个连接IP”  最后打开V2ray 开启模式**    
+
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-18.png)  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-19.png)  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-20.png)  
@@ -174,6 +177,8 @@ Just My Socks购买教程
 
 **5.经过以上操作就可以使用科学上网了**  
 
+<br/>
+<br/>
 
 ## 如果您想了解更多代理上网软件的使用 [点击这里](https://github.com/githubvpn007/v2rayNvpn#%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)  
 ## 如果您不清楚各个代理上网软件的区别 [点击这里](https://github.com/githubvpn007/proxy)  
