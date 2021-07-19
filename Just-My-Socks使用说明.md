@@ -122,9 +122,24 @@ Just My Socks购买教程
 **1.Just My Socks支持v2ray和SS订阅 所以首先我们需要下载相应的代理上网的软件，我们以windows V2ray 作为本教程使用的软件,其他端使用方式其实是一样的  [windows下载](https://github.com/2dust/v2rayN/releases) [mac下载](https://github.com/Cenmrev/V2RayX/releases)  [android下载](https://github.com/2dust/v2rayNG/releases)  [ios下载](https://github.com/githubvpn007/v2rayNvpn/releases/tag/Shadowrocket_2.1.12)**   
 
 
-**打开 我们购买的代理服务器 信息**  
+**2.打开 我们购买的代理服务器 信息 如图：**  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-10.png)
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-11.png)  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jsm-11.png)  
+
+<br/>
+<br/>
+
+**3.打开代理服务器信息界面后，首先我们需要知道Just My Socks 为V2ray 软件提供了三种方式导入代理服务器信息的方式，分别为以下三种：**  
+根据自己的需求任意选择一种方式
+
+(1)手动输入服务器地址 端口号、密码等信息。 由于Just My Socks 提供了两种代理协议  ss  和 v2ray。所以服务器信也给出了两部分信息如下图：（不推荐此方式）  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-12.png)
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-13.png)
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-14.png)
+
+
+
+
 
 
 
