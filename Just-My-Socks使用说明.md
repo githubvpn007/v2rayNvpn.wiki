@@ -119,6 +119,18 @@ Just My Socks购买教程
 使用教程
 ----
 
+**1.Just My Socks支持v2ray和SS订阅 所以首先我们需要下载相应的代理上网的软件，我们以windows V2ray 作为本教程使用的软件,其他端使用方式其实是一样的  [windows下载](https://github.com/2dust/v2rayN/releases) [mac下载](https://github.com/Cenmrev/V2RayX/releases)  [android下载](https://github.com/2dust/v2rayNG/releases)  [ios下载](https://github.com/githubvpn007/v2rayNvpn/releases/tag/Shadowrocket_2.1.12)**   
+
+
+**打开 我们购买的代理服务器 信息**  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-10.png)
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-11.png)  
+
+
+
+
+
+
 
 
 
