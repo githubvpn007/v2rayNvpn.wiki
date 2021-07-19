@@ -139,19 +139,44 @@ Just My Socks购买教程
 信息添加完之后点击 "确定"  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-14.png)  
 
+<br/>
+<br/>
 
 (2)第二种方式，也是Just My Socks 最新添加的一种方式，通过订阅连接添加代理服务器信息，方便快捷（[推荐](#1)） 
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-15.png)  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-16.png)  
 
-(3)十三种方式也就是通过扫描二维码的方式([不推荐](#1))  
+<br/>
+<br/>
+
+(3)第三种方式也就是通过扫描二维码的方式([不推荐](#1))  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-17.png) 
 
 
 
+<br/>
+<br/>
 
+
+**4.经过第3点 中提到的任意一种方式导入服务器之后， 您都需要“更新订阅”  然后 “选择一个连接IP”  最后打开V2ray 开启模式**    
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-18.png)  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-19.png)  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-20.png)  
+![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-21.png)  
+
+
+
+
+<br/>
+<br/>
+
+**5.经过以上操作就可以使用科学上网了**  
+
+
+## 如果您想了解更多代理上网软件的使用 [点击这里](https://github.com/githubvpn007/v2rayNvpn#%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)  
+## 如果您不清楚各个代理上网软件的区别 [点击这里](https://github.com/githubvpn007/proxy)  
 
 
 
