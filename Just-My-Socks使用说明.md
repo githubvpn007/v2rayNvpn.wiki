@@ -132,7 +132,7 @@ Just My Socks购买教程
 **3.打开代理服务器信息界面后，首先我们需要知道Just My Socks 为V2ray 软件提供了三种方式导入代理服务器信息的方式，分别为以下三种：**  
 根据自己的需求任意选择一种方式
 
-(1)手动输入服务器地址 端口号、密码等信息。 由于Just My Socks 提供了两种代理协议  ss  和 v2ray。所以服务器信也给出了两部分信息如下图：（不推荐此方式）  
+(1)手动输入服务器地址 端口号、密码等信息。 由于Just My Socks 提供了两种代理协议  ss  和 v2ray。所以服务器信也给出了两部分信息如下图：（[不推荐](#1)）  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-12.png)
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-13.png)  
 
@@ -140,12 +140,12 @@ Just My Socks购买教程
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-14.png)  
 
 
-(2)第二种方式，也是Just My Socks 最新添加的一种方式，通过订阅连接添加代理服务器信息，方便快捷（推荐这种方式） 
+(2)第二种方式，也是Just My Socks 最新添加的一种方式，通过订阅连接添加代理服务器信息，方便快捷（[推荐](#1)） 
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-15.png)  
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-16.png)  
 
-(3)十三种方式也就是通过扫描二维码的方式(不推荐)  
+(3)十三种方式也就是通过扫描二维码的方式([不推荐](#1))  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-17.png) 
 
