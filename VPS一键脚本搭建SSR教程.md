@@ -16,14 +16,14 @@ shadowsocks 正常工作需要服务器端和客户端两端合作实现，首�
 
 你也许会觉得买 SS 服务也很方便，但是你得要考虑以下几个问题。首先，买的 SS 服务，限制很多，终端可能只能同时在线 2 个，每个月就一点点流量可能价格却不便宜，有时候还被别人做手脚，流量跑的贼快；其次，别人收钱跑路怎么办？很多这种情况的；更重要的是，如第一个问题中描述的shadowsocks 原理，如果有心人做了一点手脚，是可以得到你的访问记录的；而自己搭建 SS/SSR 服务，一键脚本也就 10 来分钟就可以搞定。
 
-[Hostwinds](https://www.hostwinds.com/vps/unmanaged-linux) 是一家美国主机商，成立于 2010 年，国内站长使用较多的是 Hostwinds 美国 VPS 主机产品。由于 Hostwinds 美国 VPS 主机采用的是 SSD 硬盘，而且所有方案都有全球 CDN 加速功能，因而也备受用户青睐。 如今 Hostwinds 主机商提供的产品方案也非常丰富，包括虚拟主机、云主机、VPS主机以及独立主机等。目前 Hostwinds 主要有达拉斯、西雅图 2 个数据中心，其中西雅图数据中心在国内访问速度最快。现在 Hostwinds 提供免费更换IP了，没错，就是免费，免费，随意更换，可以一键解决 IP 被墙的问题了。通过 Hostwinds 搭建 SSR 是不错的选择，今天就讲解下 Hostwinds 搭建 SSR 教程。  
+[Hostwinds](https://www.hostwinds.com/11003.html) 是一家美国主机商，成立于 2010 年，国内站长使用较多的是 Hostwinds 美国 VPS 主机产品。由于 Hostwinds 美国 VPS 主机采用的是 SSD 硬盘，而且所有方案都有全球 CDN 加速功能，因而也备受用户青睐。 如今 Hostwinds 主机商提供的产品方案也非常丰富，包括虚拟主机、云主机、VPS主机以及独立主机等。目前 Hostwinds 主要有达拉斯、西雅图 2 个数据中心，其中西雅图数据中心在国内访问速度最快。现在 Hostwinds 提供免费更换IP了，没错，就是免费，免费，随意更换，可以一键解决 IP 被墙的问题了。通过 Hostwinds 搭建 SSR 是不错的选择，今天就讲解下 Hostwinds 搭建 SSR 教程。  
 
 
 # 1、购买 Hostwinds VPS
 
 首先确认不要使用任何代理，网络是什么 IP 就是什么 IP ，不然可能需要人工审核，导致 Hostwinds VPS 购买显示 "Pending" 状态， 不能即时创建服务激活。
 
-1、通过 [Hostwinds 优惠链接进入](https://www.hostwinds.com/)Hostwinds 首页，选择 “VPS” 下的 "Unmanaged VPS" ，这里是最便宜的**(注意千万不要选择页面上 3.29 美元那个，那个是虚拟空间，不是 VPS !!!)**。  
+1、通过 [Hostwinds 优惠链接进入](https://www.hostwinds.com/11003.html)Hostwinds 首页，选择 “VPS” 下的 "Unmanaged VPS" ，这里是最便宜的**(注意千万不要选择页面上 3.29 美元那个，那个是虚拟空间，不是 VPS !!!)**。  
 
 ![img](https://user-images.githubusercontent.com/52620310/62405902-216e0d00-b5d6-11e9-8361-a3a75797b52f.jpg)  
 
@@ -123,7 +123,7 @@ Hostwinds 采用 KVM，因此生成 Linux VPS 的密码的自动生成的，而 
 
 我们都众所周知由于大陆的一些原因，国外 VPS 的 IP 是经常会被禁止的，如果被大陆屏蔽了，这种情况表现为可以 ping 通 IP，但是 SSH 连接不上。Hostwind VPS 是支持更换 IP。你可以通过 “Fix ISP Block” 功能来修复 IP，这个操作会自动修改 IP，具体操作我们具体看下。  
 
-打开 ![Hostwinds 的官网](https://www.hostwinds.com/)，进入 Hostwinds 的后台控制面板：  
+打开 ![Hostwinds 的官网](https://www.hostwinds.com/11003.html)，进入 Hostwinds 的后台控制面板：  
 
 ![img](https://user-images.githubusercontent.com/52620310/62405947-9b9e9180-b5d6-11e9-987e-a6a120eeacf2.jpg)  
 
