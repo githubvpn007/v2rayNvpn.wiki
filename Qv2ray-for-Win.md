@@ -18,7 +18,7 @@ win10 2019 ltsc
 3、下载与安装
 ----
 
-win版：[Qv2ray.v2.7.0-pre2.Windows-x64.exe](https://github-releases.githubusercontent.com/192025001/f99c4280-6c6b-11eb-93ae-50f4f849c95e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210716%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210716T060736Z&X-Amz-Expires=300&X-Amz-Signature=d35eb56cdbc35eed46d550e9a3ff3c60a23c5b03514b1c6fdade6a5f9a3a2fc6&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray.v2.7.0-pre2.Windows-x64.exe&response-content-type=application%2Foctet-stream)（
+win版：[Qv2ray.v2.7.0-pre2.Windows-x64.exe](https://github-releases.githubusercontent.com/192025001/f99c4280-6c6b-11eb-93ae-50f4f849c95e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210716%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210716T060736Z&X-Amz-Expires=300&X-Amz-Signature=d35eb56cdbc35eed46d550e9a3ff3c60a23c5b03514b1c6fdade6a5f9a3a2fc6&X-Amz-SignedHeaders=host&actor_id=86774805&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray.v2.7.0-pre2.Windows-x64.exe&response-content-type=application%2Foctet-stream)
 
 下载并解压出qv2ray文件夹，点击进去运行qv2ray.exe文件即可
 
