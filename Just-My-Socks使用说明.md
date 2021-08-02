@@ -11,7 +11,7 @@ Just My socks官网是 [https://justmysocks.net](https://justmysocks3.net/member
 Just My Socks购买教程
 ----
 
-**1. 点击 [https://justmysocks3.net](https://justmysocks3.net/members/aff.php?aff=18081) 打开官网,先将语言设置为中文**  
+**1. 点击 [Just My Socks](https://justmysocks3.net/members/aff.php?aff=18081) 打开官网,先将语言设置为中文**  
 
 ![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Just-My-Socks/jms-1.png)  
 
