@@ -162,10 +162,12 @@ Hostwinds 采用 KVM，因此生成 Linux VPS 的密码的自动生成的，而 
 
 # 3、Hostwinds 安装 SSR 开始
 
-在上图的待输入内容处，粘贴下面的命令（复制下面的命令，然后在 Xshell 待输入内容处“鼠标右键”/“粘贴”即可）：  
+在上图的待输入内容处，依次粘贴执行下面的三个命令（复制下面的命令，然后在 Xshell 待输入内容处“鼠标右键”/“粘贴”即可）：  
 
-> wget --no-check-certificate -O shadowsocks-all.sh https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-all.sh
-> chmod +x shadowsocks-all.sh
+> wget --no-check-certificate -O shadowsocks-all.sh https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-all.sh  
+
+> chmod +x shadowsocks-all.sh  
+
 > ./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log
 
 （提示：如果运行上面第一条命令时，出现找不到wget之类的提示，则表明系统没有预装wget，先运行以下命令完成wget的安装）  
