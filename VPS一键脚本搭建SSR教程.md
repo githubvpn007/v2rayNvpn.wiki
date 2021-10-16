@@ -218,7 +218,10 @@ Starting ShadowsocksR failed）。请按照 [教程处理](https://blog.csdn.net
 
 ![img](https://camo.githubusercontent.com/a1c63eedaf25438473f19fa2061f0dfd7d7ec56ac7c0e255f9bd3b5cf8bf57da/68747470733a2f2f696d67323031382e636e626c6f67732e636f6d2f626c6f672f313736353439362f3230323030322f313736353439362d32303230303231393137303535393337302d313433323337383135392e6a7067)
 
-按照上面的图片就可以看到设置的 SSR 账号信息，包括 IP、端口、密码、加密方式、协议插件、混淆插件，这些信息都需要填入对应的 SSR 客户端。  
+按照上面的图片就可以看到设置的 SSR 账号信息，包括 IP、端口、密码、加密方式、协议插件、混淆插件，这些信息都需要填入对应的 SSR 客户端。   
+
+
+#### 注意：如何安装完成之后ShadowsocksR 启动失败  报错（/usr/bin/env: ‘python’: No such file or directory Starting ShadowsocksR failed） ，这是因为python指令找不到，我们需要把 /usr/local/shadowsocks/server.py 文件中最开始一行的 python  改成 python3 然后保存退出编辑。  最后在执行   `/etc/init.d/shadowsocks-r restart` 命令就可以了
 
     9.经过以上几个简单的参数选择后，SSR服务器端已经自动安装成功了。保险起见，输入reboot重启VPS服务器，SSR会自动随系统重启。  
 
