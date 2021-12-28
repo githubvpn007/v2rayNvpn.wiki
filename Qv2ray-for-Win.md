@@ -29,20 +29,20 @@ win版：[Qv2ray.v2.7.0-pre2.Windows-x64.exe](https://github.com/Qv2ray/Qv2ray/r
 
 1、点击软件左上角分组，然后新窗口左下角+号添加分组，分组名称自定义，点击ok，即退回主界面，并在主界面会显示你已设置好的分组
 
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-1.png)
+![](https://i.postimg.cc/C5KVk94s/win-1.png)
 
 <br/>
 
 2、再次点击分组，选择刚添加的分组，点订阅设置，勾选此分组是一个订阅
 
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-2.png)
+![](https://i.postimg.cc/3R1Ty32w/win-2.png)
 
 <br/>
 
 3、添加订阅
 
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-6.png)
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-4.png)
+![](https://i.postimg.cc/Y9M7qvGV/win-3.png)
+![](https://i.postimg.cc/nrwfkTRb/win-4.png)
 
 <br/>
 
@@ -62,7 +62,7 @@ win版：[Qv2ray.v2.7.0-pre2.Windows-x64.exe](https://github.com/Qv2ray/Qv2ray/r
 
 选择你将要使用的节点，双击即可开始运行节点，或单击节点，点击右方播放样式的按钮也可运行，关闭节点即点击相同位置的方框按钮
 
-![](https://github.com/githubvpn007/v2rayNvpn/blob/main/images/Qv2ray/win-5.png)
+![](https://i.postimg.cc/h4CncPSy/win-5.png)
 
 <br/>
 
