@@ -1,6 +1,7 @@
 Just My Socks介绍
 ----
-
+#### 图片显示不出来 请参考[JUST MY SOCKS购买和使用教程](https://xiaoheicn.top/just-my-socks%e8%b4%ad%e4%b9%b0%e5%92%8c%e4%bd%bf%e7%94%a8%e6%95%99%e7%a8%8b/)
+----
 **Just My Socks** 是 **搬瓦工** 官方运营的shadowsocks、V2ray机场，适合于不想买vps折腾的网友。Just My socks支持支付宝付款，7天不满意退款，使用CN2 GIA高速线路，IP被墙后自动切换，非常靠谱稳定，基本不存在跑路风险。  
 Just My socks官网是 [https://justmysocks.net](https://justmysocks3.net/members/aff.php?aff=18081)，已经被屏蔽，目前可正常访问的Just My Socks最新网址是：[https://justmysocks3.net](https://justmysocks3.net/members/aff.php?aff=18081)。  
 
